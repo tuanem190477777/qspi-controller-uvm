@@ -1,0 +1,12 @@
+// EDA Playground entry file. Playground keeps all files in one folder.
+`include "apb_if.sv"
+`include "apb_pkg.sv"
+`include "spi_flash_if.sv"
+`include "spi_flash_pkg.sv"
+`include "qspi_ral_pkg.sv"
+`include "qspi_irq_if.sv"
+`include "qspi_env_pkg.sv"
+`include "qspi_seq_pkg.sv"
+`include "qspi_test_pkg.sv"
+`include "qspi_sva.sv"
+`include "tb_top.sv"
